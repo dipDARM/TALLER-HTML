@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario Académico</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f6f9;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #fff;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: center;
+            font-size: 14px;
+        }
+        th {
+            background-color: #343a40;
+            color: white;
+        }
+        .hora {
+            font-weight: bold;
+            background-color: #e9ecef;
+            width: 12%;
+        }
+        /* Colores para diferenciar las asignaturas */
+        .recreo {
+            background-color: #ffe8cc;
+            font-weight: bold;
+            font-style: italic;
+            color: #d9480f;
+        }
+        .matematicas {
+            background-color: #d0ebff;
+            color: #1a73e8;
+            font-weight: bold;
+        }
+        .sociales {
+            background-color: #eebfee;
+            color: #b000b0;
+            font-weight: bold;
+        }
+        .ingles {
+            background-color: #d3f9d8;
+            color: #2b498a;
+            font-weight: bold;
+        }
+        .naturales {
+            background-color: #006b09a9;
+            color: #13d302;
+            font-weight: bold;
+        }
+        .castellano {
+            background-color: #f8d7da;
+            color: #842029;
+            font-weight: bold;
+        }
+        .tecnologia {
+            background-color: #fff3cd;
+            color: #856404;
+            font-weight: bold;
+        }
+        .Ed_Fisica {
+            background-color: #c8e6c9;
+            color: #2e7d32;
+            font-weight: bold;
+        }
+        .religion {
+            background-color: #f0f0f0;
+            color: #555;
+            font-weight: bold;
+        }
+        .artistica {
+            background-color: #fce4ec;
+            color: #880e4f;
+            font-weight: bold;
+        }
+        .etica {
+            background-color: #e0e0e0;
+            color: #333;
+            font-weight: bold;
+        }
+        .plan_lector {
+            background-color: #e1bee7;
+            color: #6a1b9a;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Horario Académico</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Hora</th>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Miércoles</th>
+                <th>Jueves</th>
+                <th>Viernes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="hora">07:00 - 08:00</td>
+                <td class="sociales" rowspan="2">Sociales</td>
+                <td class="naturales" rowspan="2">Naturales</td>
+                <td class="sociales" rowspan="2">Sociales</td>
+                <td class="castellano" rowspan="2">Castellano</td>
+                <td class="tecnologia">Tecnología</td>
+            </tr>
+            <tr>
+                <td class="hora">08:00 - 09:00</td>
+                <td class="castellano">Castellano</td>
+
+            </tr>
+            
+            <tr>
+                <td class="hora">09:00 - 09:20</td>
+                <td class="recreo" colspan="5">RECREO / ALMUERZO</td>
+            </tr>
+
+            <tr>
+                <td class="hora">09:20 - 10:20</td>
+                <td class="Ed_Fisica">Edu.Física</td>
+                <td class="religion">Religión</td>
+                <td class="Ed_Fisica">Edu.Física</td>
+                <td class="artistica">Arte</td>
+                <td class="castellano">Castellano</td>
+            </tr>
+
+            <tr>
+                <td class="hora">10:20 - 11:20</td>
+                <td class="matematicas">Matemáticas</td>
+                <td class="plan_lector">Plan Lector</td>
+                <td class="ingles">Inglés</td>
+                <td class="matematicas">Matemáticas</td>
+                <td class="naturales">Naturales</td>
+            </tr>
+
+            <tr>
+                <td class="hora">11:20 - 11:30</td>
+                <td class="recreo" colspan="5">RECREO / ALMUERZO</td>
+            </tr>
+
+            <tr>
+                <td class="hora">11:30 - 12:30</td>
+                <td class="matematicas">Matemáticas</td>
+                <td class="ingles">Inglés</td>
+                <td class="etica">Ética</td>
+                <td class="matematicas">Matemáticas</td>
+                <td class="naturales">Naturales</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

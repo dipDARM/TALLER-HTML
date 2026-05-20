@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reproductor Multimedia</title>
+</head>
+<body>
+
+    <main>
+        <header>
+            <h1>Reproductor Multimedia</h1>
+            <p>Prueba de inserción nativa de audio y video con controles del navegador.</p>
+            <hr>
+        </header>
+
+        <section id="seccion-audio">
+            <h2>Reproductor de Audio</h2>
+            <p>Escucha el siguiente audio:</p>
+            
+            <audio controls>
+                <source src="audio/Luma.m4a" type="audio/mpeg">
+                <source src="audio/Luma.ogg" type="audio/ogg">
+            </audio>
+        </section>
+
+        <br><br>
+        <hr>
+
+        <section id="seccion-video">
+            <h2>Reproductor de Video</h2>
+            <p>Visualiza el siguiente video:</p>
+            
+            <video controls width="640" height="360" poster="miniatura.jpg">
+                <source src="video/Ma Meilleure Ennemie.mp4" type="video/mp4">
+                <source src="video/Ma Meilleure Ennemie.webm" type="video/webm">
+            </video>
+        </section>
+
+    </main>
+
+</body>
+</html>
